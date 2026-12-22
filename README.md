@@ -38,7 +38,7 @@ mdsnag docs                   # check one folder
 ### In GitHub Actions
 
 ```yaml
-- uses: actions/checkout@v4
+- uses: actions/checkout@v7
 - run: cargo install --locked --git https://github.com/Ibeneme/mdsnag
 - run: mdsnag
 ```
